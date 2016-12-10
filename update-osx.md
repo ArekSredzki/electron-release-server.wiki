@@ -15,7 +15,7 @@ This url requires different parameters to return a correct version: `version` an
 
 ### Electron Example
 
-For example with Electron's [`autoUpdater`](https://github.com/electron/electron/blob/master/docs/api/auto-updater.md) module:
+For example with Electron's [`autoUpdater`](https://github.com/electron/electron/blob/master/docs/api/auto-updater) module:
 
 ```js
 var app = require('app');

@@ -58,10 +58,10 @@ server {
 Browse to `http://download.yourdomain.com/`
 
 ## Database setup
-See the [database setup guide](database.md).
+See the [database setup guide](database).
 
 ## Authentication
-See the [authentication guide](authentication.md).
+See the [authentication guide](authentication).
 
 ## Deployment
 See the [Sails deployment documentation](http://sailsjs.org/documentation/concepts/deployment).
